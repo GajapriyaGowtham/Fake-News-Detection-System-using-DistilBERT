@@ -176,7 +176,7 @@ kaggle
 accelerate
 nest-asyncio
 
-🎯 Learning Outcomes
+##🎯 Learning Outcomes
 By exploring this notebook, you'll learn:
 
 ✅ How to fine-tune DistilBERT for text classification
